@@ -1,4 +1,4 @@
-Characteristics of a Progressive Web App (PWA)
+### Characteristics of a Progressive Web App (PWA)
 A fully capable Progressive Web App provides the following advantages to the user.
 
 Characteristic
